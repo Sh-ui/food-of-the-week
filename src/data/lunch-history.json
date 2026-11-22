@@ -253,6 +253,18 @@
         "turkey-pita-romaine",
         "ricecake-pb"
       ]
+    },
+    {
+      "weekStart": "2026-11-22",
+      "items": [
+        "popcorn-nuts",
+        "eggs-celery-carrots",
+        "egg-muffin-cups",
+        "applesauce-nuts",
+        "hummus-pita-cucumber",
+        "apple-pb",
+        "jerky-trailmix"
+      ]
     }
   ]
 }

@@ -1,149 +1,152 @@
 {
-  "weekStart": "2026-11-15",
-  "weekTitle": "Week of November 15-21, 2026",
+  "weekStart": "2026-11-22",
+  "weekTitle": "Week of November 22-28, 2026",
   "poolSize": 52,
   "activePoolSize": 52,
   "autoGrocery": false,
   "carbServingNote": "carbServings is an approximate count of 15 g carb servings, estimated from the nutritionist handout. Always check the food label.",
   "days": [
     {
-      "date": "2026-11-15",
+      "date": "2026-11-22",
       "dow": "Sunday",
-      "id": "carrots-ranch",
-      "name": "Carrots + light ranch dip",
+      "id": "popcorn-nuts",
+      "name": "Popcorn + mixed nuts",
       "fridge": [
-        "½ cup carrots",
-        "2 Tbsp light ranch dip"
+        "3 cups popcorn",
+        "3 Tbsp mixed nuts"
+      ],
+      "carbServings": "≈1",
+      "effort": "easy",
+      "soft": false,
+      "protein": "nuts"
+    },
+    {
+      "date": "2026-11-23",
+      "dow": "Monday",
+      "id": "eggs-celery-carrots",
+      "name": "Hard-boiled eggs + celery + baby carrots",
+      "fridge": [
+        "2 hard-boiled eggs",
+        "Celery sticks",
+        "Baby carrots"
       ],
       "carbServings": "≈0–1",
       "effort": "easy",
       "soft": false,
-      "protein": "dairy_dip"
+      "protein": "egg"
     },
     {
-      "date": "2026-11-16",
-      "dow": "Monday",
-      "id": "snap-peas-hummus",
-      "name": "Sugar snap peas + hummus",
+      "date": "2026-11-24",
+      "dow": "Tuesday",
+      "id": "egg-muffin-cups",
+      "name": "Egg muffin cups (meat, spinach, cheese)",
       "fridge": [
-        "½ cup sugar snap peas",
-        "2 Tbsp hummus"
+        "2 baked egg muffin cups"
+      ],
+      "carbServings": "≈0",
+      "effort": "some",
+      "soft": true,
+      "protein": "egg"
+    },
+    {
+      "date": "2026-11-25",
+      "dow": "Wednesday",
+      "id": "applesauce-nuts",
+      "name": "Applesauce + mixed nuts",
+      "fridge": [
+        "½ cup applesauce",
+        "2 Tbsp mixed nuts"
       ],
       "carbServings": "≈1",
       "effort": "easy",
-      "soft": false,
+      "soft": true,
+      "protein": "nuts"
+    },
+    {
+      "date": "2026-11-26",
+      "dow": "Thursday",
+      "id": "hummus-pita-cucumber",
+      "name": "Hummus + whole-wheat pita + cucumber",
+      "fridge": [
+        "2 Tbsp hummus",
+        "½ whole-wheat pita",
+        "Cucumber slices"
+      ],
+      "carbServings": "≈1",
+      "effort": "easy",
+      "soft": true,
       "protein": "hummus"
     },
     {
-      "date": "2026-11-17",
-      "dow": "Tuesday",
-      "id": "cottage-tomato-toast",
-      "name": "Cottage cheese + tomato on whole-grain toast",
-      "fridge": [
-        "1 slice whole-grain toast",
-        "½ cup cottage cheese",
-        "Tomato slices"
-      ],
-      "carbServings": "≈1",
-      "effort": "some",
-      "soft": true,
-      "protein": "cottage_cheese"
-    },
-    {
-      "date": "2026-11-18",
-      "dow": "Wednesday",
-      "id": "tuna-salad-pita",
-      "name": "Tuna or egg salad + ½ whole-wheat pita",
-      "fridge": [
-        "½ cup tuna or egg salad",
-        "½ whole-wheat pita (or 4–5 crackers)"
-      ],
-      "carbServings": "≈1",
-      "effort": "easy",
-      "soft": true,
-      "protein": "tuna"
-    },
-    {
-      "date": "2026-11-19",
-      "dow": "Thursday",
-      "id": "celery-pb-raisins",
-      "name": "Celery + peanut butter + raisins (ants on a log)",
-      "fridge": [
-        "2–3 celery sticks",
-        "1 Tbsp peanut butter",
-        "1 Tbsp raisins"
-      ],
-      "carbServings": "≈1",
-      "effort": "easy",
-      "soft": false,
-      "protein": "peanut_butter"
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-11-27",
       "dow": "Friday",
-      "id": "turkey-pita-romaine",
-      "name": "Deli turkey + pita + romaine + yogurt dressing",
+      "id": "apple-pb",
+      "name": "Apple slices + peanut butter",
       "fridge": [
-        "Deli turkey",
-        "½ whole-wheat pita",
-        "Romaine",
-        "Yogurt dressing"
+        "1 small apple, sliced",
+        "1 Tbsp peanut butter"
       ],
-      "carbServings": "≈1",
-      "effort": "easy",
-      "soft": false,
-      "protein": "turkey"
-    },
-    {
-      "date": "2026-11-21",
-      "dow": "Saturday",
-      "id": "ricecake-pb",
-      "name": "Rice cake + peanut butter (or low-sugar jam)",
-      "fridge": [
-        "1 rice cake",
-        "1 Tbsp peanut butter or low-sugar jam"
-      ],
-      "carbServings": "≈1",
+      "carbServings": "≈1–2",
       "effort": "easy",
       "soft": false,
       "protein": "peanut_butter"
+    },
+    {
+      "date": "2026-11-28",
+      "dow": "Saturday",
+      "id": "jerky-trailmix",
+      "name": "Beef jerky trail mix",
+      "fridge": [
+        "Beef jerky",
+        "Almonds, cashews, walnuts, pecans",
+        "Edamame"
+      ],
+      "carbServings": "≈0–1",
+      "effort": "easy",
+      "soft": false,
+      "protein": "beef_jerky"
     }
   ],
   "grocery": [
     {
       "name": "Produce",
       "items": [
+        "Apples",
         "Baby carrots",
         "Celery",
-        "Romaine",
-        "Sugar snap peas",
-        "Tomatoes"
+        "Cucumber",
+        "Spinach"
       ]
     },
     {
       "name": "Protein",
       "items": [
-        "Deli turkey",
-        "Tuna pouches (or eggs)"
+        "Beef jerky",
+        "Cooked meat",
+        "Eggs",
+        "Hard-boiled eggs (or eggs to boil)"
       ]
     },
     {
       "name": "Dairy",
       "items": [
-        "Cottage cheese",
-        "Greek yogurt dressing",
         "Hummus",
-        "Light mayo",
-        "Light ranch dip"
+        "Shredded cheese"
+      ]
+    },
+    {
+      "name": "Frozen",
+      "items": [
+        "Shelled edamame"
       ]
     },
     {
       "name": "Pantry",
       "items": [
+        "Mixed nuts",
         "Peanut butter",
-        "Raisins",
-        "Rice cakes",
-        "Whole-grain bread",
+        "Popcorn (plain / light)",
+        "Unsweetened applesauce",
         "Whole-wheat pita"
       ]
     }
