@@ -1,153 +1,148 @@
 {
-  "weekStart": "2026-11-22",
-  "weekTitle": "Week of November 22-28, 2026",
+  "weekStart": "2026-11-29",
+  "weekTitle": "Week of November 29 - December 5, 2026",
   "poolSize": 52,
   "activePoolSize": 52,
   "autoGrocery": false,
   "carbServingNote": "carbServings is an approximate count of 15 g carb servings, estimated from the nutritionist handout. Always check the food label.",
   "days": [
     {
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "dow": "Sunday",
-      "id": "popcorn-nuts",
-      "name": "Popcorn + mixed nuts",
+      "id": "wheatthins-stringcheese",
+      "name": "Wheat Thins + string cheese",
       "fridge": [
-        "3 cups popcorn",
-        "3 Tbsp mixed nuts"
+        "10 multigrain Wheat Thins",
+        "1 string cheese"
       ],
       "carbServings": "≈1",
       "effort": "easy",
       "soft": false,
-      "protein": "nuts"
+      "protein": "cheese"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "dow": "Monday",
-      "id": "eggs-celery-carrots",
-      "name": "Hard-boiled eggs + celery + baby carrots",
+      "id": "flatout-veggie-wrap",
+      "name": "Flatout wrap with veggies + meat",
       "fridge": [
-        "2 hard-boiled eggs",
-        "Celery sticks",
-        "Baby carrots"
+        "1 Flatout wrap",
+        "Veggies",
+        "Deli meat or cheese"
       ],
-      "carbServings": "≈0–1",
+      "carbServings": "≈1",
       "effort": "easy",
       "soft": false,
-      "protein": "egg"
+      "protein": "deli"
     },
     {
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "dow": "Tuesday",
-      "id": "egg-muffin-cups",
-      "name": "Egg muffin cups (meat, spinach, cheese)",
+      "id": "chicken-kale-cold",
+      "name": "Chilled chicken + baby kale + a few crackers",
       "fridge": [
-        "2 baked egg muffin cups"
-      ],
-      "carbServings": "≈0",
-      "effort": "some",
-      "soft": true,
-      "protein": "egg"
-    },
-    {
-      "date": "2026-11-25",
-      "dow": "Wednesday",
-      "id": "applesauce-nuts",
-      "name": "Applesauce + mixed nuts",
-      "fridge": [
-        "½ cup applesauce",
-        "2 Tbsp mixed nuts"
+        "Pre-cooked chicken",
+        "Baby kale",
+        "4–5 whole-wheat crackers"
       ],
       "carbServings": "≈1",
-      "effort": "easy",
-      "soft": true,
-      "protein": "nuts"
-    },
-    {
-      "date": "2026-11-26",
-      "dow": "Thursday",
-      "id": "hummus-pita-cucumber",
-      "name": "Hummus + whole-wheat pita + cucumber",
-      "fridge": [
-        "2 Tbsp hummus",
-        "½ whole-wheat pita",
-        "Cucumber slices"
-      ],
-      "carbServings": "≈1",
-      "effort": "easy",
-      "soft": true,
-      "protein": "hummus"
-    },
-    {
-      "date": "2026-11-27",
-      "dow": "Friday",
-      "id": "apple-pb",
-      "name": "Apple slices + peanut butter",
-      "fridge": [
-        "1 small apple, sliced",
-        "1 Tbsp peanut butter"
-      ],
-      "carbServings": "≈1–2",
       "effort": "easy",
       "soft": false,
-      "protein": "peanut_butter"
+      "protein": "chicken"
     },
     {
-      "date": "2026-11-28",
-      "dow": "Saturday",
-      "id": "jerky-trailmix",
-      "name": "Beef jerky trail mix",
+      "date": "2026-12-02",
+      "dow": "Wednesday",
+      "id": "cottage-celery",
+      "name": "Cottage cheese + celery",
       "fridge": [
-        "Beef jerky",
-        "Almonds, cashews, walnuts, pecans",
-        "Edamame"
+        "½ cup cottage cheese",
+        "Celery sticks"
       ],
       "carbServings": "≈0–1",
       "effort": "easy",
-      "soft": false,
-      "protein": "beef_jerky"
+      "soft": true,
+      "protein": "cottage_cheese"
+    },
+    {
+      "date": "2026-12-03",
+      "dow": "Thursday",
+      "id": "cottage-cheese-fruitcup",
+      "name": "Cottage cheese + small fruit cup",
+      "fridge": [
+        "½ cup low-fat cottage cheese",
+        "1 small fruit cup (in juice/water)"
+      ],
+      "carbServings": "≈1",
+      "effort": "easy",
+      "soft": true,
+      "protein": "cottage_cheese"
+    },
+    {
+      "date": "2026-12-04",
+      "dow": "Friday",
+      "id": "greekyogurt-nuts",
+      "name": "Greek yogurt + nuts",
+      "fridge": [
+        "¾ cup plain Greek yogurt",
+        "2 Tbsp nuts"
+      ],
+      "carbServings": "≈1",
+      "effort": "easy",
+      "soft": true,
+      "protein": "yogurt"
+    },
+    {
+      "date": "2026-12-05",
+      "dow": "Saturday",
+      "id": "tuna-avocado-crackers",
+      "name": "Tuna + avocado + whole-wheat crackers",
+      "fridge": [
+        "1 tuna pouch",
+        "¼ avocado",
+        "4–5 whole-wheat crackers"
+      ],
+      "carbServings": "≈1",
+      "effort": "easy",
+      "soft": true,
+      "protein": "tuna"
     }
   ],
   "grocery": [
     {
       "name": "Produce",
       "items": [
-        "Apples",
-        "Baby carrots",
+        "Avocado",
+        "Baby kale",
         "Celery",
-        "Cucumber",
-        "Spinach"
+        "Mixed veggies"
       ]
     },
     {
       "name": "Protein",
       "items": [
-        "Beef jerky",
-        "Cooked meat",
-        "Eggs",
-        "Hard-boiled eggs (or eggs to boil)"
+        "Deli meat",
+        "Pre-cooked chicken",
+        "Tuna pouches"
       ]
     },
     {
       "name": "Dairy",
       "items": [
-        "Hummus",
-        "Shredded cheese"
-      ]
-    },
-    {
-      "name": "Frozen",
-      "items": [
-        "Shelled edamame"
+        "Cottage cheese",
+        "Low-fat cottage cheese",
+        "Plain Greek yogurt",
+        "String cheese"
       ]
     },
     {
       "name": "Pantry",
       "items": [
-        "Mixed nuts",
-        "Peanut butter",
-        "Popcorn (plain / light)",
-        "Unsweetened applesauce",
-        "Whole-wheat pita"
+        "Flatout / low-carb wraps",
+        "Fruit cups (in juice/water)",
+        "Multigrain Wheat Thins",
+        "Nuts",
+        "Whole-wheat crackers"
       ]
     }
   ]
