@@ -1,148 +1,158 @@
 {
-  "weekStart": "2026-11-29",
-  "weekTitle": "Week of November 29 - December 5, 2026",
+  "weekStart": "2026-12-06",
+  "weekTitle": "Week of December 6-12, 2026",
   "poolSize": 52,
   "activePoolSize": 52,
   "autoGrocery": false,
   "carbServingNote": "carbServings is an approximate count of 15 g carb servings, estimated from the nutritionist handout. Always check the food label.",
   "days": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "dow": "Sunday",
-      "id": "wheatthins-stringcheese",
-      "name": "Wheat Thins + string cheese",
+      "id": "turkey-cheese-sandwich",
+      "name": "Open turkey + cheese on whole-grain bread",
       "fridge": [
-        "10 multigrain Wheat Thins",
-        "1 string cheese"
+        "1 slice whole-grain bread",
+        "Slice of turkey",
+        "Slice of cheese",
+        "Mustard"
       ],
       "carbServings": "≈1",
       "effort": "easy",
       "soft": false,
-      "protein": "cheese"
+      "protein": "turkey"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "dow": "Monday",
-      "id": "flatout-veggie-wrap",
-      "name": "Flatout wrap with veggies + meat",
+      "id": "waffle-nutbutter",
+      "name": "Eggo waffle + nut butter",
       "fridge": [
-        "1 Flatout wrap",
-        "Veggies",
-        "Deli meat or cheese"
+        "1 Eggo waffle (toasted)",
+        "1 Tbsp nut butter"
       ],
-      "carbServings": "≈1",
-      "effort": "easy",
+      "carbServings": "≈1–2",
+      "effort": "some",
       "soft": false,
-      "protein": "deli"
+      "protein": "peanut_butter"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-08",
       "dow": "Tuesday",
-      "id": "chicken-kale-cold",
-      "name": "Chilled chicken + baby kale + a few crackers",
+      "id": "toast-cheese-egg",
+      "name": "Whole-wheat toast + cheese + hard-cooked egg",
       "fridge": [
-        "Pre-cooked chicken",
-        "Baby kale",
-        "4–5 whole-wheat crackers"
+        "1 slice whole-wheat toast",
+        "1 slice cheese",
+        "1 hard-cooked egg"
       ],
       "carbServings": "≈1",
-      "effort": "easy",
+      "effort": "some",
       "soft": false,
-      "protein": "chicken"
+      "protein": "egg"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "dow": "Wednesday",
-      "id": "cottage-celery",
-      "name": "Cottage cheese + celery",
+      "id": "greekyogurt-celery",
+      "name": "Greek yogurt + celery",
       "fridge": [
-        "½ cup cottage cheese",
+        "¾ cup plain Greek yogurt",
         "Celery sticks"
       ],
       "carbServings": "≈0–1",
       "effort": "easy",
       "soft": true,
-      "protein": "cottage_cheese"
-    },
-    {
-      "date": "2026-12-03",
-      "dow": "Thursday",
-      "id": "cottage-cheese-fruitcup",
-      "name": "Cottage cheese + small fruit cup",
-      "fridge": [
-        "½ cup low-fat cottage cheese",
-        "1 small fruit cup (in juice/water)"
-      ],
-      "carbServings": "≈1",
-      "effort": "easy",
-      "soft": true,
-      "protein": "cottage_cheese"
-    },
-    {
-      "date": "2026-12-04",
-      "dow": "Friday",
-      "id": "greekyogurt-nuts",
-      "name": "Greek yogurt + nuts",
-      "fridge": [
-        "¾ cup plain Greek yogurt",
-        "2 Tbsp nuts"
-      ],
-      "carbServings": "≈1",
-      "effort": "easy",
-      "soft": true,
       "protein": "yogurt"
     },
     {
-      "date": "2026-12-05",
-      "dow": "Saturday",
-      "id": "tuna-avocado-crackers",
-      "name": "Tuna + avocado + whole-wheat crackers",
+      "date": "2026-12-10",
+      "dow": "Thursday",
+      "id": "tortilla-salsa-cheese",
+      "name": "Flour tortilla + salsa + cheese",
       "fridge": [
-        "1 tuna pouch",
-        "¼ avocado",
-        "4–5 whole-wheat crackers"
+        "1 small flour tortilla",
+        "Salsa",
+        "Shredded cheese"
       ],
       "carbServings": "≈1",
       "effort": "easy",
       "soft": true,
-      "protein": "tuna"
+      "protein": "cheese"
+    },
+    {
+      "date": "2026-12-11",
+      "dow": "Friday",
+      "id": "cottage-pineapple-seeds",
+      "name": "Cottage cheese + pineapple + sunflower seeds",
+      "fridge": [
+        "½ cup cottage cheese",
+        "½ cup pineapple",
+        "1 Tbsp sunflower seeds"
+      ],
+      "carbServings": "≈1",
+      "effort": "easy",
+      "soft": true,
+      "protein": "cottage_cheese"
+    },
+    {
+      "date": "2026-12-12",
+      "dow": "Saturday",
+      "id": "jello-fruit-cottage",
+      "name": "Sugar-free jello + fruit + cottage cheese",
+      "fridge": [
+        "1 cup sugar-free jello",
+        "½ cup fruit",
+        "½ cup cottage cheese"
+      ],
+      "carbServings": "≈1",
+      "effort": "easy",
+      "soft": true,
+      "protein": "cottage_cheese"
     }
   ],
   "grocery": [
     {
       "name": "Produce",
       "items": [
-        "Avocado",
-        "Baby kale",
         "Celery",
-        "Mixed veggies"
+        "Fruit",
+        "Pineapple (or cups)",
+        "Salsa"
       ]
     },
     {
       "name": "Protein",
       "items": [
-        "Deli meat",
-        "Pre-cooked chicken",
-        "Tuna pouches"
+        "Deli turkey",
+        "Eggs"
       ]
     },
     {
       "name": "Dairy",
       "items": [
+        "Cheese slices",
         "Cottage cheese",
-        "Low-fat cottage cheese",
         "Plain Greek yogurt",
-        "String cheese"
+        "Shredded cheese"
+      ]
+    },
+    {
+      "name": "Frozen",
+      "items": [
+        "Eggo waffles"
       ]
     },
     {
       "name": "Pantry",
       "items": [
-        "Flatout / low-carb wraps",
-        "Fruit cups (in juice/water)",
-        "Multigrain Wheat Thins",
-        "Nuts",
-        "Whole-wheat crackers"
+        "Mustard",
+        "Nut butter",
+        "Small tortillas",
+        "Sugar-free jello",
+        "Sunflower seeds",
+        "Whole-grain bread",
+        "Whole-wheat bread"
       ]
     }
   ]

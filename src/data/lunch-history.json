@@ -277,6 +277,18 @@
         "greekyogurt-nuts",
         "tuna-avocado-crackers"
       ]
+    },
+    {
+      "weekStart": "2026-12-06",
+      "items": [
+        "turkey-cheese-sandwich",
+        "waffle-nutbutter",
+        "toast-cheese-egg",
+        "greekyogurt-celery",
+        "tortilla-salsa-cheese",
+        "cottage-pineapple-seeds",
+        "jello-fruit-cottage"
+      ]
     }
   ]
 }
