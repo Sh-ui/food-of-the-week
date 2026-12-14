@@ -289,6 +289,18 @@
         "cottage-pineapple-seeds",
         "jello-fruit-cottage"
       ]
+    },
+    {
+      "weekStart": "2026-12-13",
+      "items": [
+        "graham-pb",
+        "rice-pudding-nuts",
+        "english-muffin-nutbutter",
+        "egg-fruit",
+        "salmon-crackers-cucumber",
+        "greekyogurt-berries",
+        "broccoli-cheese-kale"
+      ]
     }
   ]
 }
